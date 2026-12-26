@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayodhya Stay & Travel | Your Complete Ayodhya Travel Coordinator</title>
+  <style>
+    :root {
+      --saffron: #d95d1e;
+      --saffron-dark: #b34712;
+      --maroon: #4a151b;
+      --gold: #e6a93c;
+      --cream: #fdf8f0;
+      --text: #2c1e16;
+      --muted: #6b574b;
+      --whatsapp: #25d366;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--cream);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #fff;
+      border-bottom: 2px solid var(--gold);
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--maroon);
+      text-decoration: none;
+    }
+
+    .brand span {
+      color: var(--saffron);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--maroon);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .nav-btn {
+      background: var(--whatsapp);
+      color: #fff !important;
+      padding: 0.45rem 1rem;
+      border-radius: 50px;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, rgba(74, 21, 27, 0.93), rgba(217, 93, 30, 0.86));
+      color: #fff;
+      text-align: center;
+      padding: 4.5rem 1.25rem;
+    }
+
+    .hero h1 {
+      font-size: 2.15rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.25;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: 0 auto 2rem;
+      font-size: 1.05rem;
+      opacity: 0.96;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 0.85rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 0.85rem 1.5rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.98rem;
+      display: inline-block;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-wa {
+      background: var(--whatsapp);
+      color: #fff;
+    }
+
+    .btn-call {
+      background: var(--gold);
+      color: var(--maroon);
+    }
+
+    section {
+      padding: 3.5rem 1.25rem;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      text-align: center;
+      color: var(--maroon);
+      font-size: 1.85rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--muted);
+      margin-bottom: 2.2rem;
+      font-size: 0.98rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 14px rgba(74, 21, 27, 0.07);
+      border-top: 4px solid var(--saffron);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card h3 {
+      color: var(--maroon);
+      margin-bottom: 0.5rem;
+      font-size: 1.2rem;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .price-tag {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--saffron-dark);
+      margin: 0.35rem 0 0.8rem;
+    }
+
+    .card ul {
+      padding-left: 1.15rem;
+      margin-bottom: 1.25rem;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .card ul li {
+      margin-bottom: 0.35rem;
+    }
+
+    .card-btn {
+      background: var(--cream);
+      color: var(--saffron-dark);
+      border: 1.5px solid var(--saffron);
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      text-align: center;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .card-btn:hover {
+      background: var(--saffron);
+      color: #fff;
+    }
+
+    .note-box {
+      background: #fff8eb;
+      border-left: 4px solid var(--gold);
+      padding: 1rem 1.25rem;
+      border-radius: 8px;
+      margin-bottom: 2rem;
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+
+    .box-white {
+      background: #fff;
+      border-radius: 16px;
+      padding: 1.75rem;
+      box-shadow: 0 4px 14px rgba(74, 21, 27, 0.06);
+    }
+
+    .itinerary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .timeline-item {
+      padding: 0.85rem 0;
+      border-bottom: 1px dashed #e5d8c8;
+    }
+
+    .timeline-item:last-child {
+      border-bottom: none;
+    }
+
+    .timeline-item strong {
+      color: var(--saffron-dark);
+      display: block;
+      margin-bottom: 0.2rem;
+    }
+
+    .review-card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 1.4rem;
+      box-shadow: 0 4px 14px rgba(74, 21, 27, 0.06);
+      border-left: 4px solid var(--gold);
+    }
+
+    .stars {
+      color: #e6a93c;
+      font-size: 1.05rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .reviewer {
+      margin-top: 0.85rem;
+      font-weight: 700;
+      color: var(--maroon);
+      font-size: 0.9rem;
+    }
+
+    details {
+      background: #fff;
+      border-radius: 10px;
+      padding: 1rem 1.2rem;
+      margin-bottom: 0.85rem;
+      box-shadow: 0 2px 8px rgba(74, 21, 27, 0.05);
+      border: 1px solid #efe5d8;
+    }
+
+    summary {
+      font-weight: 700;
+      color: var(--maroon);
+      cursor: pointer;
+      font-size: 0.98rem;
+    }
+
+    details p {
+      margin-top: 0.65rem;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+
+    .map-wrap {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 2px solid var(--gold);
+      margin-top: 1rem;
+    }
+
+    .distance-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .dist-item {
+      background: var(--cream);
+      padding: 0.9rem 1rem;
+      border-radius: 10px;
+      border: 1px solid #e6d6c3;
+      text-align: center;
+    }
+
+    .dist-item strong {
+      color: var(--maroon);
+      display: block;
+    }
+
+    .form-box {
+      background: #fff;
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 2rem;
+      border-radius: 16px;
+      box-shadow: 0 6px 20px rgba(74, 21, 27, 0.09);
+      border-top: 4px solid var(--gold);
+    }
+
+    .form-group {
+      margin-bottom: 1.1rem;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+      color: var(--maroon);
+      font-size: 0.92rem;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 0.75rem;
+      border: 1.5px solid #e0d3c3;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      background: #fffdf9;
+    }
+
+    .float-wa {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--whatsapp);
+      color: #fff;
+      padding: 0.85rem 1.25rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.22);
+      z-index: 999;
+    }
+
+    footer {
+      background: var(--maroon);
+      color: #f5e6d3;
+      text-align: center;
+      padding: 2.25rem 1.25rem;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+    }
+
+    footer strong {
+      color: var(--gold);
+    }
+
+    .disclaimer {
+      margin-top: 0.85rem;
+      font-size: 0.82rem;
+      opacity: 0.86;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="#" class="brand">Ayodhya <span>Stay & Travel</span></a>
+    <nav class="nav-links">
+      <a href="#services">Services (सेवाएं)</a>
+      <a href="#packages">Plans (योजनाएं)</a>
+      <a href="#itinerary">Itinerary</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://wa.me/919565925159?text=Namaste!%20Mujhe%20Ayodhya%20trip%20coordination%20ki%20jaankari%20chahiye." class="nav-btn">WhatsApp Book</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>अयोध्या यात्रा को बनाएं आसान और यादगार (Easy & Memorable Ayodhya Trip)</h1>
+    <p>Your Complete Ayodhya Travel Coordinator — Partner Hotels & Guest Houses, Station/Airport Pickup, Pure Vegetarian Food, और Local Darshan Guide का end-to-end arrangement।</p>
+    <div class="btn-group">
+      <a href="https://wa.me/919565925159?text=Namaste!%20Mujhe%20Ayodhya%20yatra%20coordinate%20karwani%20hai." class="btn btn-wa">WhatsApp पर Book करें</a>
+      <a href="tel:+919565925159" class="btn btn-call">Call Now: +91 95659 25159</a>
+    </div>
+  </div>
+
+  <!-- 1. SERVICES -->
+  <section id="services">
+    <h2 class="section-title">Hamari Services (हमारी सेवाएं)</h2>
+    <p class="section-subtitle">आने, रहने, घूमने और भोजन की complete coordination</p>
+    <div class="note-box">
+      <strong>Note:</strong> हम एक local travel coordinator के रूप में काम करते हैं। Stay arrangement हमारे <strong>5–6 trusted partner hotels & guest houses</strong> के माध्यम से किया जाता है (availability और budget के अनुसार)। हर service की fee itemized quote के रूप में WhatsApp पर confirm की जाती है।
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div>
+          <h3>Assisted Hotel & Guest House Booking</h3>
+          <p>Partner hotels और guest houses में आपके budget के अनुसार AC और non-AC rooms की व्यवस्था।</p>
+        </div>
+        <a href="https://wa.me/919565925159?text=Namaste!%20Mujhe%20Partner%20Hotel%20ya%20Guest%20House%20book%20karna%20hai." class="card-btn">Check Room Availability</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <h3>Auto & Cab Booking</h3>
+          <p>Railway station, bus stand, airport और partner hotel से pickup/drop तथा local sightseeing vehicles।</p>
+        </div>
+        <a href="https://wa.me/919565925159?text=Namaste!%20Mujhe%20Auto%20ya%20Cab%20book%20karni%20hai." class="card-btn">Ask Cab Rate</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <h3>Tourist Guide (स्थानीय गाइड)</h3>
+          <p>अयोध्या के प्रमुख धार्मिक और दर्शनीय स्थलों की जानकारी तथा local sightseeing guidance।</p>
+        </div>
+        <a href="https://wa.me/919565925159?text=Namaste!%20Mujhe%20Ayodhya%20Tourist%20Guide%20chahiye." class="card-btn">Book via WhatsApp</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <h3>Food Arrangement (भोजन व्यवस्था)</h3>
+          <p>यात्रा के दौरान शुद्ध, स्वच्छ और सात्विक vegetarian भोजन की व्यवस्था।</p>
+        </div>
+        <a href="https://wa.me/919565925159?text=Namaste!%20Mujhe%20Food%20Arrangement%20ke%20baare%20mein%20jaankari%20chahiye." class="card-btn">Book via WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. COORDINATION PLANS / ITEMIZED FEE -->
+  <section id="packages">
+    <h2 class="section-title">Coordination Plans & Itemized Fees</h2>
+    <p class="section-subtitle">अपनी जरूरत के अनुसार चुनें — हर service की अलग fee (itemized quote) WhatsApp पर दी जाएगी</p>
+    <div class="grid">
+      <div class="card" style="border-top-color: var(--gold);">
+        <div>
+          <h3>Station / Airport Pickup</h3>
+          <div class="price-tag">Itemized Fee (Quote on WhatsApp)</div>
+          <ul>
+            <li>Ayodhya Dham Station / Bus Stand / Airport pickup</li>
+            <li>Auto, E-Rickshaw या AC Cab options</li>
+            <li>Partner hotel या darshan sthal drop</li>
+          </ul>
+        </div>
+        <a href="https://wa.me/919565925159?text=Namaste!%20Mujhe%20Station/Airport%20Pickup%20ka%20rate%20jaanna%20hai." class="card-btn">Get Pickup Quote</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <h3>1-Day Ayodhya Darshan</h3>
+          <div class="price-tag">Vehicle + Guide Fee Separately</div>
+          <ul>
+            <li>Local sightseeing vehicle arrangement</li>
+            <li>Shri Ram Mandir, Hanuman Garhi & Kanak Bhawan</li>
+            <li>शाम की Saryu Ghat Aarti</li>
+            <li>Local Guide & food support (optional)</li>
+          </ul>
+        </div>
+        <a href="https://wa.me/919565925159?text=Namaste!%20Mujhe%201-Day%20Ayodhya%20Darshan%20ka%20quote%20chahiye." class="card-btn">Get 1-Day Quote</a>
+      </div>
+
+      <div class="card" style="border-top-color: var(--maroon);">
+        <div>
+          <h3>Complete End-to-End Trip</h3>
+          <div class="price-tag">Custom Itemized Quote</div>
+          <ul>
+            <li>Partner Hotel / Guest House (subject to availability)</li>
+            <li>Pickup/Drop + Local Darshan vehicle</li>
+            <li>Guide & pure vegetarian food coordination</li>
+            <li>Stay, cab, food और guide की अलग-अलग fee</li>
+          </ul>
+        </div>
+        <a href="https://wa.me/919565925159?text=Namaste!%20Mujhe%20Complete%20Ayodhya%20Trip%20coordination%20ka%20quote%20chahiye." class="card-btn">Get Custom Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. ITINERARY -->
+  <section id="itinerary">
+    <h2 class="section-title">1-Day & 2-Day Yatra Itinerary</h2>
+    <p class="section-subtitle">अयोध्या दर्शन का सरल और सुविधाजनक plan</p>
+    <div class="itinerary-grid">
+      <div class="box-white">
+        <h3 style="color: var(--maroon); margin-bottom: 1rem;">Day 1 — मुख्य दर्शन (Main Darshan)</h3>
+        <div class="timeline-item">
+          <strong>सुबह (Morning): Pickup & Fresh Up</strong>
+          Station/Bus Stand से pickup, partner hotel check-in और नाश्ता।
+        </div>
+        <div class="timeline-item">
+          <strong>Hanuman Garhi</strong>
+          परंपरा के अनुसार पहले हनुमान जी के दर्शन।
+        </div>
+        <div class="timeline-item">
+          <strong>Shri Ram Janmabhoomi Darshan</strong>
+          प्रभु श्री राम के भव्य मंदिर के दर्शन।
+        </div>
+        <div class="timeline-item">
+          <strong>दोपहर (Afternoon): भोजन & Kanak Bhawan</strong>
+          शुद्ध vegetarian lunch, फिर Kanak Bhawan और Dashrath Mahal।
+        </div>
+        <div class="timeline-item">
+          <strong>शाम (Evening): Saryu Ghat Aarti</strong>
+          Ram Ki Paidi भ्रमण और Saryu Aarti का अनुभव।
+        </div>
+      </div>
+
+      <div class="box-white">
+        <h3 style="color: var(--maroon); margin-bottom: 1rem;">Day 2 — आसपास के स्थल (Nearby Places)</h3>
+        <div class="timeline-item">
+          <strong>सुबह (Morning): Nageshwarnath & Guptar Ghat</strong>
+          शांत घाट पर दर्शन और morning walk।
+        </div>
+        <div class="timeline-item">
+          <strong>Surya Kund & Maniparvat</strong>
+          प्रमुख पौराणिक स्थलों का local tour।
+        </div>
+        <div class="timeline-item">
+          <strong>दोपहर (Afternoon): Prasad & Shopping</strong>
+          प्रसाद और यादगार सामग्री लेने का समय।
+        </div>
+        <div class="timeline-item">
+          <strong>शाम (Evening): Drop-off</strong>
+          आपकी train/bus/flight timing के अनुसार safe drop।
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. GOOGLE MAP & LOCATION -->
+  <section id="location">
+    <h2 class="section-title">Location & Distances (स्थान और दूरियां)</h2>
+    <p class="section-subtitle">Ayodhya Dham, Uttar Pradesh</p>
+    <div class="box-white">
+      <div class="distance-list">
+        <div class="dist-item">
+          <strong>Ayodhya Dham Junction</strong>
+          <span>~1.5 – 2 km (approx.)</span>
+        </div>
+        <div class="dist-item">
+          <strong>Shri Ram Mandir</strong>
+          <span>~1 – 2 km (approx.)</span>
+        </div>
+        <div class="dist-item">
+          <strong>Ayodhya Airport (Maharshi Valmiki)</strong>
+          <span>~8 – 10 km (approx.)</span>
+        </div>
+      </div>
+      <div class="map-wrap">
+        <iframe
+          src="https://maps.google.com/maps?q=Ayodhya%20Dham%2C%20Uttar%20Pradesh&t=&z=13&ie=UTF8&iwloc=&output=embed"
+          width="100%"
+          height="320"
+          style="border:0; display:block;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. CUSTOMER REVIEWS -->
+  <section id="reviews">
+    <h2 class="section-title">Customer Reviews (यात्रियों के अनुभव)</h2>
+    <p class="section-subtitle">हमारे साथ यात्रा कर चुके श्रद्धालुओं की प्रतिक्रिया</p>
+    <div class="grid">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Family के साथ Ayodhya आए थे। Station pickup समय पर मिला और partner hotel के rooms साफ थे। Darshan आसानी से हो गया।"</p>
+        <div class="reviewer">— Rajesh Verma, Lucknow</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Guide ने सभी मंदिरों की जानकारी अच्छे से दी। Pure vegetarian भोजन की व्यवस्था भी बहुत अच्छी थी।"</p>
+        <div class="reviewer">— Sunita Sharma, Jaipur</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"एक ही WhatsApp message पर cab और guest house coordinate हो गया। Clear itemized fee और cooperative support!"</p>
+        <div class="reviewer">— Amit Patel, Ahmedabad</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. FAQ -->
+  <section id="faq">
+    <h2 class="section-title">FAQ (अक्सर पूछे जाने वाले प्रश्न)</h2>
+    <p class="section-subtitle">Booking से पहले जरूरी जानकारी</p>
+    <div style="max-width: 820px; margin: 0 auto;">
+      <details>
+        <summary>क्या hotel आपका अपना है या partner properties हैं?</summary>
+        <p>हम local travel coordinator हैं और हमारे संपर्क में 5–6 trusted partner hotels & guest houses हैं। आपके budget और date के अनुसार room arrange किया जाता है।</p>
+      </details>
+      <details>
+        <summary>Payment / fees कैसे तय होती हैं?</summary>
+        <p>हर service (stay, cab/auto, guide, और food) की fee अलग-अलग (itemized) या requirement के अनुसार WhatsApp पर confirm की जाती है।</p>
+      </details>
+      <details>
+        <summary>क्या advance booking जरूरी है?</summary>
+        <p>हाँ, partner rooms और cabs hold करने के लिए 2–3 दिन पहले WhatsApp पर booking confirm करना बेहतर रहता है, विशेषकर weekends और festivals में।</p>
+      </details>
+      <details>
+        <summary>Darshan में लगभग कितना समय लगता है?</summary>
+        <p>सामान्य दिनों में Shri Ram Janmabhoomi darshan में 1–2 घंटे लग सकते हैं। भीड़ के अनुसार समय बदल सकता है।</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- 7. QUICK BOOKING FORM -->
+  <section id="booking">
+    <h2 class="section-title">Quick Booking Enquiry (त्वरित पूछताछ)</h2>
+    <p class="section-subtitle">Details भरें — submit करते ही enquiry WhatsApp पर खुल जाएगी</p>
+    <div class="form-box">
+      <form id="waForm">
+        <div class="form-group">
+          <label for="name">Name (आपका नाम)</label>
+          <input type="text" id="name" placeholder="जैसे: Rahul Sharma" required />
+        </div>
+        <div class="form-group">
+          <label for="phone">Mobile Number (मोबाइल नंबर)</label>
+          <input type="tel" id="phone" placeholder="10-digit number" required />
+        </div>
+        <div class="form-group">
+          <label for="service">Service / Plan (सेवा चुनें)</label>
+          <select id="service">
+            <option value="Complete End-to-End Trip Coordination">Complete End-to-End Trip Coordination</option>
+            <option value="Assisted Partner Hotel / Guest House Booking">Assisted Partner Hotel / Guest House Booking</option>
+            <option value="1-Day Ayodhya Darshan">1-Day Ayodhya Darshan</option>
+            <option value="Station / Airport Pickup">Station / Airport Pickup</option>
+            <option value="Auto & Cab Booking">Auto & Cab Booking</option>
+            <option value="Tourist Guide">Tourist Guide</option>
+            <option value="Food Arrangement">Food Arrangement</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="date">Travel Date (यात्रा की तारीख)</label>
+          <input type="date" id="date" required />
+        </div>
+        <div class="form-group">
+          <label for="guests">Guests (कुल लोग)</label>
+          <input type="number" id="guests" min="1" value="2" required />
+        </div>
+        <button type="submit" class="btn btn-wa" style="width: 100%;">Send Enquiry on WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>Ayodhya Stay & Travel</strong> — Your Complete Ayodhya Travel Coordinator</p>
+    <p>Phone / WhatsApp: +91 95659 25159 | Location: Ayodhya, Uttar Pradesh</p>
+    <p class="disclaimer">*Disclaimer: Stay bookings हमारे local partner hotels & guest houses के माध्यम से subject to availability की जाती हैं। Rates, darshan/aarti timings, और vehicle availability समय व भीड़ के अनुसार बदल सकते हैं। अंतिम itemized fee WhatsApp पर confirm करें।</p>
+  </footer>
+
+  <a href="https://wa.me/919565925159?text=Namaste!%20Mujhe%20Ayodhya%20trip%20coordinate%20karwani%20hai." class="float-wa">WhatsApp</a>
+
+  <script>
+    document.getElementById('waForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const phone = document.getElementById('phone').value;
+      const service = document.getElementById('service').value;
+      const date = document.getElementById('date').value;
+      const guests = document.getElementById('guests').value;
+
+      const msg = `Namaste Ayodhya Stay & Travel!%0A` +
+                  `*Name / नाम:* ${encodeURIComponent(name)}%0A` +
+                  `*Phone:* ${encodeURIComponent(phone)}%0A` +
+                  `*Service / Plan:* ${encodeURIComponent(service)}%0A` +
+                  `*Date / तारीख:* ${encodeURIComponent(date)}%0A` +
+                  `*Guests / लोग:* ${encodeURIComponent(guests)}`;
+
+      window.open(`https://wa.me/919565925159?text=${msg}`, '_blank');
+    });
+  </script>
+
+</body>
+</html>
